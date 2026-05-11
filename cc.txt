@@ -1,0 +1,647 @@
+# Cloud Computing Viva Questions and Answers (SPPU 2019 Pattern)
+
+## 1. What is Cloud Computing?
+
+Cloud computing is the delivery of computing services like servers, storage, databases, networking, and software over the internet. It allows users to access resources on demand without owning physical hardware.
+
+## 2. What are the main characteristics of cloud computing?
+
+The main characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. These features make cloud computing flexible and cost-effective.
+
+## 3. What is virtualization?
+
+Virtualization is the process of creating virtual versions of hardware, operating systems, storage, or networks. It helps multiple virtual machines run on a single physical system.
+
+## 4. What is a Virtual Machine (VM)?
+
+A Virtual Machine is a software-based computer that runs an operating system and applications like a physical computer. It uses virtualized hardware resources provided by the host system.
+
+## 5. What is a hypervisor?
+
+A hypervisor is software that creates and manages virtual machines. It allocates hardware resources such as CPU, memory, and storage to different VMs.
+
+## 6. What are the types of hypervisors?
+
+There are two types of hypervisors: Type 1 and Type 2. Type 1 runs directly on hardware, while Type 2 runs on top of an operating system.
+
+## 7. What is the difference between Type 1 and Type 2 hypervisor?
+
+Type 1 hypervisor works directly on physical hardware and provides better performance. Type 2 hypervisor runs on an existing operating system and is mainly used for testing or development.
+
+## 8. What is cloud storage?
+
+Cloud storage is a service where data is stored on remote servers and accessed through the internet. It provides scalability, backup, and easy accessibility.
+
+## 9. What are the advantages of cloud computing?
+
+Cloud computing reduces hardware cost, provides scalability, and allows remote access to resources. It also improves collaboration and data backup.
+
+## 10. What are the disadvantages of cloud computing?
+
+Cloud computing may face security risks, internet dependency, and downtime issues. Data privacy and vendor lock-in are also major concerns.
+
+## 11. What is SaaS?
+
+Software as a Service (SaaS) is a cloud model where software applications are provided over the internet. Users can access the software using a browser without installation.
+
+## 12. What is PaaS?
+
+Platform as a Service (PaaS) provides a platform for developers to build, test, and deploy applications. It removes the need to manage hardware and operating systems.
+
+## 13. What is IaaS?
+
+Infrastructure as a Service (IaaS) provides virtualized computing resources such as servers, storage, and networking. Users can manage operating systems and applications themselves.
+
+## 14. Give examples of SaaS.
+
+Examples of SaaS are Google Docs, Gmail, Microsoft 365, and Dropbox. These applications are accessed directly through the internet.
+
+## 15. Give examples of PaaS.
+
+Examples of PaaS are Google App Engine, Heroku, and Microsoft Azure App Services. These platforms help developers deploy applications quickly.
+
+## 16. Give examples of IaaS.
+
+Examples of IaaS are Amazon EC2, Google Compute Engine, and Microsoft Azure Virtual Machines. These services provide virtual infrastructure.
+
+## 17. What is public cloud?
+
+A public cloud is a cloud infrastructure available to the general public over the internet. It is owned and managed by third-party providers.
+
+## 18. What is private cloud?
+
+A private cloud is dedicated to a single organization and provides better security and control. It can be hosted internally or by a third-party provider.
+
+## 19. What is hybrid cloud?
+
+Hybrid cloud combines public and private cloud environments. It allows data and applications to move between both clouds for flexibility.
+
+## 20. What is community cloud?
+
+A community cloud is shared among organizations with similar requirements and security needs. It helps reduce cost while maintaining collaboration.
+
+## 21. What is elasticity in cloud computing?
+
+Elasticity is the ability of the cloud to automatically increase or decrease resources based on demand. It ensures efficient utilization of resources.
+
+## 22. What is scalability?
+
+Scalability is the ability of a system to handle increasing workloads by adding resources. It can be vertical scaling or horizontal scaling.
+
+## 23. Difference between scalability and elasticity?
+
+Scalability increases system capacity to handle growth, while elasticity automatically adjusts resources dynamically based on demand. Elasticity is more temporary and automatic.
+
+## 24. What is load balancing?
+
+Load balancing distributes workloads across multiple servers to improve performance and availability. It prevents any single server from becoming overloaded.
+
+## 25. What is multitenancy?
+
+Multitenancy is a feature where multiple users share the same cloud infrastructure while keeping their data isolated. It improves resource utilization and reduces cost.
+
+## 26. What is cloud deployment?
+
+Cloud deployment refers to the method used to deploy cloud services such as public, private, hybrid, or community cloud. It defines how resources are managed and accessed.
+
+## 27. What is data redundancy?
+
+Data redundancy means storing multiple copies of data at different locations. It helps in data recovery during hardware failure or disasters.
+
+## 28. What is fault tolerance?
+
+Fault tolerance is the ability of a system to continue operating even if some components fail. It improves system reliability and availability.
+
+## 29. What is disaster recovery?
+
+Disaster recovery is a strategy to recover data and services after failures or disasters. It helps maintain business continuity.
+
+## 30. What is a data center?
+
+A data center is a facility that contains servers, networking devices, and storage systems. Cloud providers use data centers to deliver cloud services.
+
+## 31. What is edge computing?
+
+Edge computing processes data closer to the source instead of a centralized cloud server. It reduces latency and improves performance.
+
+## 32. What is fog computing?
+
+Fog computing extends cloud services closer to end devices through intermediate nodes. It supports real-time processing and IoT applications.
+
+## 33. What is utility computing?
+
+Utility computing is a model where computing resources are provided based on usage. Users pay only for the services they consume.
+
+## 34. What is serverless computing?
+
+Serverless computing allows developers to run code without managing servers. The cloud provider automatically handles infrastructure and scaling.
+
+## 35. What is AWS?
+
+Amazon Web Services (AWS) is a popular cloud computing platform provided by Amazon. It offers services like storage, databases, and virtual machines.
+
+## 36. What is Microsoft Azure?
+
+Microsoft Azure is a cloud platform that provides computing, networking, and storage services. It supports application development and deployment.
+
+## 37. What is Google Cloud Platform?
+
+Google Cloud Platform (GCP) is a cloud computing service offered by Google. It provides infrastructure, analytics, and machine learning services.
+
+## 38. What is cloud security?
+
+Cloud security refers to technologies and practices used to protect cloud data, applications, and infrastructure. It includes encryption, authentication, and access control.
+
+## 39. What is encryption?
+
+Encryption is the process of converting data into unreadable form to prevent unauthorized access. Only authorized users can decrypt and read the data.
+
+## 40. What is authentication?
+
+Authentication is the process of verifying the identity of a user or system. It ensures that only authorized users can access resources.
+
+## 41. What is authorization?
+
+Authorization determines what resources or actions a user is allowed to access after authentication. It controls permissions within the system.
+
+## 42. What is MFA?
+
+Multi-Factor Authentication (MFA) is a security method requiring multiple verification methods. It increases account security by adding extra protection.
+
+## 43. What is SLA?
+
+Service Level Agreement (SLA) is a contract between a service provider and customer. It defines service quality, uptime, and responsibilities.
+
+## 44. What is cloud migration?
+
+Cloud migration is the process of moving applications, data, or services from local systems to the cloud. It helps improve scalability and efficiency.
+
+## 45. What is pay-as-you-go model?
+
+Pay-as-you-go is a pricing model where users pay only for the resources they use. It reduces unnecessary infrastructure costs.
+
+## 46. What is resource pooling?
+
+Resource pooling means cloud providers share computing resources among multiple users dynamically. It improves efficiency and resource utilization.
+
+## 47. What is API in cloud computing?
+
+API stands for Application Programming Interface. It allows communication between cloud services and applications.
+
+## 48. What is CDN?
+
+Content Delivery Network (CDN) is a network of distributed servers used to deliver content faster. It reduces latency and improves user experience.
+
+## 49. What is cloud bursting?
+
+Cloud bursting is a technique where applications use private cloud resources normally and switch to public cloud resources during high demand.
+
+## 50. What is vendor lock-in?
+
+Vendor lock-in occurs when customers become dependent on a single cloud provider and face difficulty switching to another provider.
+
+## 51. What is Docker?
+
+Docker is a containerization platform used to package applications and their dependencies together. It ensures consistent execution across environments.
+
+## 52. What is a container?
+
+A container is a lightweight package containing an application and its dependencies. Containers share the host operating system kernel.
+
+## 53. Difference between VM and container?
+
+Virtual machines include a complete operating system, while containers share the host OS. Containers are lighter and faster than VMs.
+
+## 54. What is Kubernetes?
+
+Kubernetes is an orchestration tool used to manage, deploy, and scale containers automatically. It improves container management efficiency.
+
+## 55. What is Hadoop?
+
+Hadoop is an open-source framework used for storing and processing large datasets across distributed systems. It supports big data applications.
+
+## 56. What is MapReduce?
+
+MapReduce is a programming model used in Hadoop for processing large amounts of data in parallel. It consists of Map and Reduce phases.
+
+## 57. What is Big Data?
+
+Big Data refers to extremely large and complex datasets that cannot be processed using traditional methods. It requires advanced storage and processing techniques.
+
+## 58. What are the 5 Vs of Big Data?
+
+The 5 Vs are Volume, Velocity, Variety, Veracity, and Value. These characteristics define big data systems.
+
+## 59. What is IoT?
+
+Internet of Things (IoT) is a network of connected devices that collect and exchange data over the internet. Cloud computing supports IoT data storage and processing.
+
+## 60. What is cloud monitoring?
+
+Cloud monitoring is the process of tracking cloud resources, applications, and services. It helps maintain performance and availability.
+
+## 61. What is autoscaling?
+
+Autoscaling automatically increases or decreases cloud resources based on workload demand. It improves efficiency and reduces cost.
+
+## 62. What is green computing?
+
+Green computing focuses on reducing energy consumption and environmental impact in computing systems. Cloud computing supports resource optimization.
+
+## 63. What is live migration?
+
+Live migration is the process of moving a virtual machine from one physical server to another without shutting it down. It minimizes downtime.
+
+## 64. What is NAS?
+
+Network Attached Storage (NAS) is a storage device connected to a network that allows multiple users to access data. It provides centralized storage.
+
+## 65. What is SAN?
+
+Storage Area Network (SAN) is a high-speed network connecting storage devices to servers. It provides block-level storage access.
+
+## 66. Difference between NAS and SAN?
+
+NAS provides file-level storage over a network, while SAN provides block-level storage. SAN is generally faster and used in enterprise environments.
+
+## 67. What is cloud backup?
+
+Cloud backup is the process of storing copies of data on cloud servers. It helps recover data during accidental loss or system failure.
+
+## 68. What is data integrity?
+
+Data integrity ensures that data remains accurate, consistent, and unaltered during storage and transmission.
+
+## 69. What is latency?
+
+Latency is the delay between sending a request and receiving a response. Lower latency improves system performance.
+
+## 70. What is throughput?
+
+Throughput refers to the amount of data transferred over a network in a given time. Higher throughput improves communication efficiency.
+
+## 71. What is bandwidth?
+
+Bandwidth is the maximum amount of data that can be transmitted over a network in a specific time. It affects network speed and performance.
+
+## 72. What is cloud orchestration?
+
+Cloud orchestration is the automated management and coordination of cloud resources and services. It simplifies complex workflows.
+
+## 73. What is DevOps?
+
+DevOps is a practice that combines software development and IT operations. It improves collaboration, automation, and faster delivery.
+
+## 74. What is CI/CD?
+
+CI/CD stands for Continuous Integration and Continuous Deployment. It automates software testing and deployment processes.
+
+## 75. What is a snapshot in cloud computing?
+
+A snapshot is a backup copy of a virtual machine or storage volume at a specific point in time. It helps in recovery and restoration.
+
+## 76. What is cloud federation?
+
+Cloud federation is the collaboration between multiple cloud providers to share resources and services. It improves interoperability.
+
+## 77. What is interoperability?
+
+Interoperability is the ability of different cloud systems and services to work together. It enables data and application portability.
+
+## 78. What is cloud portability?
+
+Cloud portability is the ability to move applications and data from one cloud provider to another with minimal changes.
+
+## 79. What is a private IP address?
+
+A private IP address is used within a local network and cannot be accessed directly from the internet. It helps improve network security.
+
+## 80. What is a public IP address?
+
+A public IP address is accessible over the internet and uniquely identifies a device or server globally.
+
+## 81. What is DNS?
+
+Domain Name System (DNS) converts domain names into IP addresses. It helps users access websites easily.
+
+## 82. What is a firewall?
+
+A firewall is a security system that monitors and controls incoming and outgoing network traffic. It protects systems from unauthorized access.
+
+## 83. What is cloud bursting used for?
+
+Cloud bursting is used to handle temporary workload increases by utilizing public cloud resources when private cloud capacity is exceeded.
+
+## 84. What is a region in cloud computing?
+
+A region is a geographical area containing multiple data centers of a cloud provider. It helps improve availability and performance.
+
+## 85. What is an availability zone?
+
+An availability zone is an isolated data center within a cloud region. It provides fault tolerance and high availability.
+
+## 86. What is object storage?
+
+Object storage stores data as objects with metadata and unique identifiers. It is commonly used for cloud storage services.
+
+## 87. What is block storage?
+
+Block storage divides data into fixed-size blocks and stores them separately. It is mainly used for databases and virtual machines.
+
+## 88. What is file storage?
+
+File storage organizes data in a hierarchical structure using files and folders. It is commonly used in traditional systems.
+
+## 89. What is cloud compliance?
+
+Cloud compliance means following legal, security, and industry regulations while using cloud services. It ensures data protection and standards.
+
+## 90. What is data privacy?
+
+Data privacy refers to protecting personal and sensitive information from unauthorized access or misuse.
+
+## 91. What is ransomware?
+
+Ransomware is a type of malware that encrypts user data and demands payment to restore access. Cloud backups help reduce its impact.
+
+## 92. What is phishing?
+
+Phishing is a cyberattack where attackers trick users into revealing sensitive information using fake emails or websites.
+
+## 93. What is malware?
+
+Malware is malicious software designed to damage, disrupt, or gain unauthorized access to systems and data.
+
+## 94. What is DDoS attack?
+
+Distributed Denial of Service (DDoS) attack floods a server or network with excessive traffic to make services unavailable.
+
+## 95. What is edge device?
+
+An edge device is a device located near the data source that performs local processing before sending data to the cloud.
+
+## 96. What is cloud native application?
+
+A cloud native application is designed specifically to run in cloud environments using microservices, containers, and automation.
+
+## 97. What are microservices?
+
+Microservices are a software architecture where applications are divided into small independent services. Each service performs a specific function.
+
+## 98. What is virtualization used for in cloud computing?
+
+Virtualization helps create multiple virtual resources from a single physical system. It improves resource utilization and flexibility.
+
+## 99. Why is cloud computing important?
+
+Cloud computing provides flexible, scalable, and cost-effective services over the internet. It supports modern applications and remote access.
+
+## 100. What is the future of cloud computing?
+
+The future of cloud computing includes AI integration, edge computing, serverless technologies, and improved security solutions. It will continue supporting digital transformation.
+1. What is EC2?
+
+Amazon Web Services EC2 (Elastic Compute Cloud) is a cloud service provided by AWS that allows users to create and run virtual servers called instances over the internet. It provides scalable computing resources based on user requirements.
+
+EC2 is mainly used for hosting websites, applications, databases, and cloud services. It is an example of IaaS (Infrastructure as a Service) because it provides virtual infrastructure resources.
+
+2. What is Salesforce?
+
+Salesforce Salesforce is a cloud-based Customer Relationship Management (CRM) platform used to manage customer data, sales, marketing, and support services. It helps organizations improve customer interaction and business processes.
+
+Salesforce is mainly considered a SaaS (Software as a Service) platform because users access its software through the internet without installing it locally. It also provides PaaS services for application development.
+
+3. What is AWS?
+
+Amazon Web Services AWS (Amazon Web Services) is a cloud computing platform provided by Amazon that offers services like storage, networking, databases, security, and virtual machines.
+
+AWS supports cloud models such as IaaS, PaaS, and SaaS. It follows a pay-as-you-go model and helps users build and deploy applications without maintaining physical hardware.
+
+4. What is Google Cloud Console?
+
+Google Cloud Platform Google Cloud Console is a web-based interface used to manage Google Cloud services and resources. It allows users to create projects, manage virtual machines, databases, networking, and cloud storage.
+
+It provides a graphical dashboard for monitoring cloud resources, configuring settings, checking billing information, and deploying applications on Google Cloud Platform.
+5. what are steps of cloud migration
+Cloud migration is done to move applications, data, and services from local systems to cloud platforms for better flexibility, scalability, and performance. It helps organizations access resources from anywhere through the internet.
+It also reduces hardware and maintenance costs because companies do not need to manage physical servers manually. Cloud migration improves data backup, disaster recovery, security, and storage management.
+Another reason for cloud migration is easy scalability and faster deployment of applications. Organizations can quickly increase or decrease resources according to workload requirements.
+steps:
+1. Assessment and Planning
+
+In this step, the organization studies existing applications, data, and infrastructure before moving to the cloud. The suitable cloud model, cloud provider, budget, and migration strategy are decided.
+
+2. Cloud Readiness Analysis
+
+The system is checked to ensure that applications and data are compatible with the cloud environment. Security requirements, storage needs, and network configurations are also analyzed.
+
+3. Data and Application Migration
+
+Applications, databases, and files are transferred from local systems to cloud servers. Different migration tools and techniques are used to move data safely with minimum downtime.
+
+4. Testing and Validation
+
+After migration, testing is performed to verify that applications and services work correctly in the cloud. Performance, security, connectivity, and data accuracy are checked properly.
+
+5. Deployment
+
+The migrated applications and services are made live for users. Cloud resources are configured and optimized according to business requirements.
+
+6. Monitoring and Optimization
+
+The cloud environment is continuously monitored for performance, cost, and security. Resources are optimized to improve efficiency and reduce unnecessary expenses.
+
+7. Maintenance and Security Management
+
+Regular updates, backups, and security checks are performed after migration. This helps maintain system reliability, data protection, and business continuity.
+
+
+PRACTICALLL::::
+
+1. Case Study on Amazon EC2 and Creating an Ubuntu Instance
+What is Amazon EC2?
+
+Amazon Web Services EC2 (Elastic Compute Cloud) is a cloud service provided by AWS that allows users to create virtual computers called instances over the internet. These virtual systems can run applications, websites, databases, and servers without using physical hardware.
+
+EC2 is mainly an example of IaaS (Infrastructure as a Service) because it provides virtual infrastructure such as CPU, RAM, storage, and networking resources.
+
+What is an Instance?
+
+An instance is a virtual machine created inside AWS EC2. It behaves like a real computer and contains an operating system, storage, memory, and processing power.
+
+Instances are used for web hosting, application deployment, database management, software testing, and cloud storage services.
+
+Why do we create an Ubuntu Instance?
+
+Ubuntu is a Linux operating system commonly used in cloud environments because it is lightweight, secure, open-source, and easy to manage.
+
+We create Ubuntu instances to:
+
+Host websites
+Run applications
+Perform cloud experiments
+Learn server management
+Deploy databases and APIs
+What do we do in this practical?
+
+In this practical, we:
+
+Login to AWS Console
+Open EC2 Dashboard
+Create a new Ubuntu instance
+Configure storage and security settings
+Generate key pair for authentication
+Launch the instance
+Connect the instance using SSH or PuTTY
+
+This practical helps students understand how cloud servers are created and managed remotely.
+
+Why do we connect the instance?
+
+Connecting the instance allows users to control the virtual server remotely using terminal commands. After connecting, users can install software, host websites, manage files, and configure servers.
+
+Where is EC2 used?
+
+EC2 is used in:
+
+Web hosting
+Cloud applications
+Gaming servers
+Big data processing
+AI and machine learning
+Software testing
+Backup and recovery systems
+2. Installation and Configuration of Google App Engine
+What is Google App Engine?
+
+Google Cloud Platform Google App Engine is a cloud platform provided by Google for developing and hosting web applications.
+
+It is an example of PaaS (Platform as a Service) because it provides a ready environment for developers without managing hardware or servers.
+
+Why do we use Google App Engine?
+
+Google App Engine is used to:
+
+Develop web applications
+Deploy cloud applications
+Automatically scale applications
+Reduce server management work
+
+It helps developers focus mainly on coding instead of infrastructure management.
+
+What do we do in this practical?
+
+In this practical, we:
+
+Install Google Cloud SDK
+Configure Google Cloud account
+Create a cloud project
+Enable App Engine services
+Deploy a sample application
+Run and test the application
+Why is configuration required?
+
+Configuration connects the local system with Google Cloud services. It helps manage projects, deploy applications, and monitor cloud resources properly.
+
+Where is Google App Engine used?
+
+It is used in:
+
+Web application hosting
+Mobile backend services
+Enterprise applications
+APIs and cloud services
+Startup applications
+3. Creating an Application in Salesforce using Apex Programming
+What is Salesforce?
+
+Salesforce Salesforce is a cloud-based CRM platform used for customer relationship management, sales, marketing, and business automation.
+
+It is mainly a SaaS platform, but also provides PaaS services for application development.
+
+What is Apex Programming Language?
+
+Apex is a programming language provided by Salesforce for creating custom business applications and automation inside Salesforce.
+
+It is similar to Java and is used to create backend logic in Salesforce applications.
+
+Why do we use Apex?
+
+Apex is used to:
+
+Automate business processes
+Create custom applications
+Validate data
+Perform database operations
+Implement business logic
+What do we do in this practical?
+
+In this practical, we:
+
+Login to Salesforce Developer Account
+Open Developer Console
+Write Apex code
+Create classes and objects
+Execute the program
+Test application functionality
+Where is Salesforce used?
+
+Salesforce is used in:
+
+Customer management systems
+Banking applications
+Healthcare systems
+Marketing automation
+Sales tracking
+Business analytics
+4. Design and Develop Custom Application (Mini Project) using Salesforce Cloud
+What is a Custom Application?
+
+A custom application is a software application developed according to specific business requirements using Salesforce tools and cloud services.
+
+Why do we create custom applications?
+
+Custom applications are created to:
+
+Automate company tasks
+Manage customer data
+Improve workflow
+Reduce manual work
+Increase productivity
+What do we do in this practical?
+
+In this practical, we:
+
+Create objects and fields
+Design forms and layouts
+Write Apex code
+Create workflows and reports
+Test the application
+Deploy the project
+What are Objects in Salesforce?
+
+Objects are database tables used to store data in Salesforce. They contain records and fields similar to rows and columns in a database.
+
+Examples:
+
+Customer object
+Employee object
+Product object
+What are Fields?
+
+Fields are attributes inside objects used to store specific information like name, email, phone number, etc.
+
+What is Workflow?
+
+Workflow is an automation feature in Salesforce used to perform automatic actions like sending emails or updating records when certain conditions are met.
+
+Where are Salesforce custom applications used?
+
+They are used in:
+
+College management systems
+Hospital management systems
+CRM applications
+Inventory management
+Employee management
+Banking systems
