@@ -1,0 +1,1017 @@
+1) A* (A STAR) ALGORITHM
+What is A* Algorithm?
+
+A* (A Star) Algorithm is an intelligent searching algorithm used in Artificial Intelligence to find the shortest and best path from a starting point to a destination point.
+
+It is called an informed search algorithm because it uses extra information (heuristic value) to decide which path is better.
+
+It is one of the most important path finding algorithms in AI.
+
+Real Life Example
+
+Suppose you are going from:
+
+Home → College
+
+There are many roads available.
+
+A* tries to:
+
+Find shortest road
+Avoid unnecessary roads
+Reach destination quickly
+
+Exactly same thing happens in:
+
+GPS
+Games
+Robots
+Where A* is Used
+1. GPS Navigation
+
+Used in:
+
+Google Maps
+Uber
+Delivery applications
+
+Purpose:
+To find shortest and fastest route.
+
+2. Video Games
+
+In games:
+
+Enemy finds player
+Character moves intelligently
+Maze solving happens
+
+Example:
+If player hides behind wall, enemy finds shortest path.
+
+3. Robotics
+
+Robots use A* to:
+
+Avoid obstacles
+Reach target safely
+Move efficiently
+
+Example:
+Cleaning robot finding route inside room.
+
+4. Maze Solving
+
+A* can solve:
+
+Maze games
+Puzzle maps
+
+by finding shortest exit path.
+
+Main Idea Behind A*
+
+A* calculates a value called total estimated cost.
+
+It uses:
+
+f(n)=g(n)+h(n)
+
+Meaning of Each Term
+Symbol	Meaning
+g(n)	Actual cost from start node to current node
+h(n)	Estimated cost from current node to goal
+f(n)	Total estimated cost
+Understanding with Simple Example
+
+Suppose:
+
+Start = Pune
+Goal = Mumbai
+g(n) Meaning
+
+Distance already traveled.
+
+Example:
+
+Pune → Lonavala = 60 km
+
+So:
+
+g(n)=60
+h(n) Meaning
+
+Estimated remaining distance.
+
+Example:
+
+Lonavala → Mumbai ≈ 80 km
+
+So:
+
+h(n)=80
+f(n) Meaning
+
+Total estimated distance.
+
+f(n)=60+80=140
+
+A* chooses path with minimum f(n).
+
+Step-by-Step Working of A*
+
+Suppose graph:
+
+       A
+     /   \
+    B     C
+   / \   / \
+  D   E F   G
+
+Goal:
+Reach node G from A.
+
+Step 1: Start Node
+
+Start from:
+
+A
+
+Add A into OPEN list.
+
+OPEN List
+
+Contains nodes that:
+
+Need to be explored
+CLOSED List
+
+Contains nodes already visited.
+
+Step 2: Explore Neighbors
+
+Neighbors of A:
+
+B and C
+
+Calculate:
+
+g(n)
+h(n)
+f(n)
+Step 3: Choose Best Node
+
+Suppose:
+
+f(B)=10
+f(C)=6
+
+Choose:
+
+C
+
+because smaller cost.
+
+Step 4: Repeat
+
+Explore neighbors of C.
+
+Continue until:
+
+Goal reached
+Heuristic Function
+What is Heuristic?
+
+Heuristic means:
+
+Intelligent estimation
+
+It predicts how close node is to goal.
+
+Common Heuristics
+1. Manhattan Distance
+
+Used in:
+
+Grid path finding
+Puzzle problems
+
+Formula:
+
+h(n)=∣x
+1
+	​
+
+−x
+2
+	​
+
+∣+∣y
+1
+	​
+
+−y
+2
+	​
+
+∣
+
+2. Euclidean Distance
+
+Straight-line distance.
+
+Formula:
+
+h(n)=
+(x
+2
+	​
+
+−x
+1
+	​
+
+)
+2
++(y
+2
+	​
+
+−y
+1
+	​
+
+)
+2
+	​
+
+
+Advantages of A*
+Advantage	Explanation
+Fast	Uses heuristic guidance
+Optimal	Finds shortest path
+Efficient	Avoids unnecessary nodes
+Disadvantages of A*
+Disadvantage	Explanation
+High memory	Stores many nodes
+Depends on heuristic	Bad heuristic gives poor performance
+Purpose of A*
+
+Main purpose:
+
+Intelligent path finding
+Shortest path optimization
+Efficient searching
+2) 8 PUZZLE PROBLEM
+What is 8 Puzzle Problem?
+
+8 Puzzle is a famous Artificial Intelligence problem.
+
+It contains:
+
+8 numbered tiles
+1 empty space
+3×3 board
+
+Goal:
+Arrange tiles in correct order.
+
+Example
+Initial State
+1 2 3
+4 _ 6
+7 5 8
+Goal State
+1 2 3
+4 5 6
+7 8 _
+Rules
+
+Only tile next to empty space can move.
+
+Possible moves:
+
+Up
+Down
+Left
+Right
+Where it is Used
+1. AI Learning
+
+Used for:
+
+Search algorithms
+Heuristics
+State space search
+2. Gaming
+
+Sliding puzzle games use same logic.
+
+3. Research
+
+Scientists test new AI algorithms on puzzle problems.
+
+Important Concept: State Space
+
+Every arrangement is called:
+
+State
+
+Example:
+
+1 2 3
+4 5 6
+7 _ 8
+
+is one state.
+
+State Space Search
+
+AI searches many states until goal found.
+
+How Solution Happens
+
+Suppose:
+
+1 2 3
+4 _ 6
+7 5 8
+
+Empty space can move:
+
+Down
+Left
+Right
+Up
+
+Each movement creates new state.
+
+Search Tree
+
+Every possible move creates branches.
+
+AI explores tree until:
+
+Goal state reached
+Algorithms Used
+1. BFS
+
+Checks level-by-level.
+
+2. DFS
+
+Checks deeply first.
+
+3. A*
+
+Most efficient for puzzle solving.
+
+Heuristic in 8 Puzzle
+
+Most common heuristic:
+
+Number of misplaced tiles
+
+Example:
+
+If:
+
+Tile 5 and 8 wrong
+
+Heuristic value:
+
+h(n)=2
+Another Heuristic
+
+Manhattan Distance:
+
+Distance each tile is away from correct position.
+
+Advantages
+Advantage	Explanation
+Good AI example	Teaches searching
+Simple visualization	Easy understanding
+Uses heuristics	Practical AI concept
+Purpose
+
+Main purpose:
+
+Learn AI searching
+Understand heuristics
+Study optimization problems
+
+3) GREEDY SEARCH ALGORITHM
+What is Greedy Algorithm?
+
+Greedy Algorithm is an algorithmic technique in which:
+
+At every step,
+The best immediate choice is selected,
+Without thinking too much about future consequences.
+
+It focuses on:
+
+Local optimum
+
+hoping to achieve:
+
+Global optimum
+Simple Real Life Example
+
+Suppose you are very hungry.
+
+You see:
+
+Pizza, Burger, Sandwich
+
+You immediately choose:
+
+Most tasty option
+
+without checking future health impact.
+
+This is greedy behavior.
+
+Main Idea
+
+At every step:
+
+Choose best available option
+
+and never reconsider previous decision.
+
+Where Greedy Algorithm is Used
+1. Coin Change Problem
+
+Finding minimum coins.
+
+2. Job Scheduling
+
+Selecting jobs with maximum profit.
+
+3. Network Routing
+
+Shortest immediate route selection.
+
+4. Huffman Coding
+
+Data compression.
+
+5. Minimum Spanning Tree
+
+Used in:
+
+Prim’s Algorithm
+Kruskal’s Algorithm
+Example: Coin Change Problem
+
+Suppose:
+
+Amount = ₹30
+Coins = 20, 10, 5
+Step 1
+
+Largest possible coin:
+
+20
+
+Remaining:
+
+10
+Step 2
+
+Largest possible:
+
+10
+
+Remaining:
+
+0
+
+Answer:
+
+20 + 10
+
+Total:
+
+2 coins
+How Greedy Works
+Step-by-Step
+Step 1
+
+Look at available choices.
+
+Step 2
+
+Pick best immediate choice.
+
+Step 3
+
+Reduce problem size.
+
+Step 4
+
+Repeat until solution found.
+
+Advantages
+Advantage	Explanation
+Fast	Takes immediate decisions
+Simple	Easy implementation
+Efficient	Less memory usage
+Disadvantages
+Disadvantage	Explanation
+Not always optimal	Local optimum may fail
+No reconsideration	Previous mistakes remain
+Purpose
+
+Main purpose:
+
+Quick optimization
+Approximate best solution
+Faster decision making
+
+4) BFS (BREADTH FIRST SEARCH)
+What is BFS?
+
+BFS is a graph traversal algorithm that:
+
+Explores neighbor nodes first
+Traverses level-by-level
+
+It searches broadly before going deep.
+
+Real Life Example
+
+Suppose you spread news among friends.
+
+You first tell:
+
+Direct friends
+
+Then:
+
+Friends of friends
+
+This is BFS style traversal.
+
+Where BFS is Used
+1. Social Networks
+
+Finding mutual friends.
+
+2. Shortest Path Problems
+
+In unweighted graphs.
+
+3. Web Crawlers
+
+Search engines explore linked pages.
+
+4. Tree Traversal
+
+Level-order traversal.
+
+Important Data Structure
+
+BFS uses:
+
+Queue
+Queue Principle
+
+Queue works on:
+
+FIFO (First In First Out)
+
+Meaning:
+First inserted node exits first.
+
+Example Graph
+      A
+    /   \
+   B     C
+  / \     \
+ D   E     F
+BFS Traversal
+
+Start:
+
+A
+Step 1
+
+Visit:
+
+A
+
+Insert neighbors:
+
+B, C
+
+Queue:
+
+B C
+Step 2
+
+Visit:
+
+B
+
+Insert:
+
+D, E
+
+Queue:
+
+C D E
+Step 3
+
+Visit:
+
+C
+
+Insert:
+
+F
+
+Queue:
+
+D E F
+Final Traversal
+A B C D E F
+BFS Characteristics
+Property	Description
+Complete	Visits all nodes
+Shortest Path	Works in unweighted graphs
+Level Wise	Explores neighbors first
+Advantages
+Advantage	Explanation
+Finds shortest path	In unweighted graph
+Simple traversal	Easy implementation
+Disadvantages
+Disadvantage	Explanation
+High memory	Queue stores many nodes
+Purpose
+
+Main purpose:
+
+Graph traversal
+Shortest path finding
+Level-order exploration
+
+5) DFS (DEPTH FIRST SEARCH)
+What is DFS?
+
+DFS is a graph traversal algorithm that:
+
+Explores one branch deeply first,
+Then backtracks.
+
+It searches depth-wise.
+
+Real Life Example
+
+Suppose you enter a maze.
+
+You:
+
+Keep moving forward,
+Until dead end,
+Then return back.
+
+This is DFS behavior.
+
+Where DFS is Used
+1. Maze Solving
+2. Backtracking Problems
+3. Cycle Detection
+4. Topological Sorting
+5. Path Finding
+Important Data Structure
+
+DFS uses:
+
+Stack
+or
+Recursion
+Stack Principle
+
+Stack follows:
+
+LIFO (Last In First Out)
+Example Graph
+      A
+    /   \
+   B     C
+  / \
+ D   E
+DFS Traversal
+
+Start:
+
+A
+Step 1
+
+Go to:
+
+B
+Step 2
+
+Go deeper:
+
+D
+
+Dead end reached.
+
+Step 3
+
+Backtrack to:
+
+B
+
+Visit:
+
+E
+Step 4
+
+Backtrack to:
+
+A
+
+Visit:
+
+C
+Final DFS Traversal
+A B D E C
+Advantages
+Advantage	Explanation
+Less memory	Stores fewer nodes
+Good for deep search	Explores branch completely
+Disadvantages
+Disadvantage	Explanation
+May not find shortest path	Deep branch may be wrong
+Purpose
+
+Main purpose:
+
+Deep searching
+Backtracking
+Graph traversal
+
+6) PRIM’S ALGORITHM
+What is Prim’s Algorithm?
+
+Prim’s Algorithm is a greedy algorithm used to find:
+
+Minimum Spanning Tree (MST)
+What is Minimum Spanning Tree?
+
+A tree that:
+
+Connects all vertices
+Has minimum total edge cost
+Contains no cycle
+Real Life Example
+
+Suppose:
+
+Cities need internet cables
+Cable cost differs
+
+Goal:
+
+Connect all cities with minimum cost
+
+Prim’s Algorithm solves this.
+
+Where Prim’s Algorithm is Used
+1. Telephone Networks
+2. Road Construction
+3. Electrical Wiring
+4. Water Pipe Systems
+5. Computer Networks
+Main Idea
+
+At every step:
+
+Choose minimum cost edge
+
+without forming cycle.
+
+Consider a graph shaped like:
+
+One hexagon
+Two triangles connected inside/outside
+
+We will apply Prim’s Algorithm on it.
+
+Graph Structure
+
+Vertices:
+
+A, B, C, D, E, F
+
+Hexagon shape:
+
+      A
+    /   \
+   F     B
+   |     |
+   E     C
+    \   /
+      D
+
+Now add 2 triangles:
+
+Triangle 1: A-B-D
+Triangle 2: D-E-F
+Edge Weights
+A-B = 4
+B-C = 2
+C-D = 3
+D-E = 4
+E-F = 5
+F-A = 1
+
+A-D = 6
+D-F = 2
+Goal of Prim’s Algorithm
+
+Find:
+
+Minimum Spanning Tree (MST)
+
+Meaning:
+
+Connect all vertices
+Minimum total cost
+No cycles
+Step-by-Step Prim’s Algorithm
+Step 1: Start from Any Vertex
+
+Start from:
+
+A
+
+Visited:
+
+A
+Step 2: Find Minimum Edge from A
+
+Edges from A:
+
+A-B = 4
+A-F = 1
+A-D = 6
+
+Smallest:
+
+A-F = 1
+
+Select:
+
+A-F
+
+Visited:
+
+A, F
+
+MST Cost:
+
+1
+Step 3: Check Edges from A and F
+
+Possible edges:
+
+A-B = 4
+A-D = 6
+F-E = 5
+F-D = 2
+
+Smallest:
+
+F-D = 2
+
+Select:
+
+F-D
+
+Visited:
+
+A, F, D
+
+MST Cost:
+
+1 + 2 = 3
+Step 4: Check New Possible Edges
+
+Possible:
+
+D-C = 3
+D-E = 4
+A-B = 4
+A-D = 6
+F-E = 5
+
+Smallest:
+
+D-C = 3
+
+Select:
+
+D-C
+
+Visited:
+
+A, F, D, C
+
+MST Cost:
+
+3 + 3 = 6
+Step 5: Continue
+
+Possible edges:
+
+C-B = 2
+D-E = 4
+A-B = 4
+F-E = 5
+
+Smallest:
+
+C-B = 2
+
+Select:
+
+C-B
+
+Visited:
+
+A, B, C, D, F
+
+MST Cost:
+
+6 + 2 = 8
+Step 6: Add Remaining Vertex
+
+Remaining vertex:
+
+E
+
+Possible edges:
+
+D-E = 4
+F-E = 5
+
+Smallest:
+
+D-E = 4
+
+Select:
+
+D-E
+
+Visited:
+
+All vertices visited
+
+Final MST Cost:
+
+8 + 4 = 12
+Final Minimum Spanning Tree
+
+Selected edges:
+
+A-F = 1
+F-D = 2
+D-C = 3
+C-B = 2
+D-E = 4
+Final MST Diagram
+      A
+     /
+    F
+     \
+      D
+     / \
+    C   E
+    |
+    B
+Important Observation
+
+Prim’s Algorithm:
+
+Always selects minimum edge
+Avoids cycles
+Connects all vertices
+Produces minimum cost network
+Real Life Use of This
+
+This type of MST problem is used in:
+
+Internet cable connections
+Telephone networks
+Electric wiring
+Road systems
+
+Goal:
+
+Minimum total connection cost
